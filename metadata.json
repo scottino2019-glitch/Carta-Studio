@@ -1,0 +1,6 @@
+{
+  "name": "CartaStudio — Atelier Planner Stampabili",
+  "description": "Crea planner personalizzati da stampare, lavagne con post-it, quaderni per appunti, calendari scrivibili, nuvole, fumetti ed emoji partendo da un foglio vuoto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
